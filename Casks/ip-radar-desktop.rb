@@ -1,8 +1,8 @@
 cask "ip-radar-desktop" do
-  version "0.1.28"
-  sha256 "bc41d95aeabb30df2631d0c4bde4a296b8676fade30d1872764510938ee14c45"
+  version "0.1.30"
+  sha256 "d8165f71d9ace75608a7a03d3727da9451953c923aeb3d4c429671c22200f3b2"
 
-  url "https://github.com/steponeerror/ip-radar-desktop/releases/download/v0.1.28/IP.Radar.Desktop_0.1.28_aarch64.dmg"
+  url "https://github.com/steponeerror/ip-radar-desktop/releases/download/v0.1.30/IP.Radar.Desktop_0.1.30_aarch64.dmg"
   name "IP Radar Desktop"
   desc "Tauri 2 companion for ip-radar"
   homepage "https://github.com/steponeerror/ip-radar-desktop"
